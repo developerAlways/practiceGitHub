@@ -10,6 +10,9 @@ class myInformation:
         print(f"Last Name: {self.lname}")
         print(f"Age: {self.age}")
 
+    def __str__(self):
+        return f"{self.fname} {self.lname} is {self.age} years old"
+
 #  creating objects from different instanced of the classes 
 
 sunny_info = myInformation("Sunny","Kumar",23)
