@@ -1,4 +1,29 @@
-def addNums():
-    return lambda takeName : takeName.upper()
-multplyBy = addNums()
-print(multplyBy("Bunny")) # 11
+# Understanding the concepts of class 
+
+class myInformation:
+    def __init__(self,fname,lname,age):
+        self.fname = fname
+        self.lname = lname
+        self.age = age
+    def printInfo(self):
+        print(f"First Name: {self.fname}")
+        print(f"Last Name: {self.lname}")
+        print(f"Age: {self.age}")
+
+#  creating objects from different instanced of the classes 
+
+sunny_info = myInformation("Sunny","Kumar",23)
+
+class officialInfo(myInformation):
+    def __init__(self,fname,lname,age,official_name,official_designation):
+        super().__init__(fname,lname,age)
+        self.official_name = official_name
+        self.official_designation = official_designation
+
+    def printInfo(self):
+        print(f"Official Name: {self.official_name}")
+        print(f"Official Designation: {self.official_designation}")
+
+sunnyCompleteInfo = officialInfo("Sunny","Kumar",23,"Sunny Kumar","Software Engineer")
+
+sunnyCompleteInfo.printInfo()
