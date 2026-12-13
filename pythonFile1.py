@@ -27,6 +27,6 @@ class officialInfo(myInformation):
         print(f"Official Name: {self.official_name}")
         print(f"Official Designation: {self.official_designation}")
 
-sunnyCompleteInfo = officialInfo("Sunny","Kumar",23,"Sunny Kumar","Software Engineer")
+sunnyCompleteInfo = officialInfo("Sunny","Kumar",25,"Sunny Kumar","Applied AI Engineer")
 
 sunnyCompleteInfo.printInfo()
