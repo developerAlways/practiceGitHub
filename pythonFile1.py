@@ -15,7 +15,7 @@ class myInformation:
 
 #  creating objects from different instanced of the classes 
 
-sunny_info = myInformation("Funny","Sharma",23)
+sunny_info = myInformation("Funny","Sharma",25)
 
 class officialInfo(myInformation):
     def __init__(self,fname,lname,age,official_name,official_designation):
