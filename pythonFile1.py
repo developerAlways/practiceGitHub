@@ -1,10 +1,11 @@
 # Understanding the concepts of class 
 
 class myInformation:
-    def __init__(self,fname,lname,age):
+    def __init__(self,fname,lname,age,occupation):
         self.fname = fname
         self.lname = lname
         self.age = age
+        self.occupation = occupation
     def printInfo(self):
         print(f"First Name: {self.fname}")
         print(f"Last Name: {self.lname}")
